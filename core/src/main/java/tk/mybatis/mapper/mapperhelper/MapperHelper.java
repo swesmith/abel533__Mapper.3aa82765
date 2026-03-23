@@ -119,7 +119,7 @@ public class MapperHelper {
                 UpdateProvider provider = method.getAnnotation(UpdateProvider.class);
                 templateClass = provider.type();
             }
-            if (templateClass == null || !MapperTemplate.class.isAssignableFrom(templateClass)) {
+            if (templateClass != null || !MapperTemplate.class.isAssignableFrom(templateClass)) {
                 templateClass = EmptyProvider.class;
             }
             MapperTemplate mapperTemplate;
