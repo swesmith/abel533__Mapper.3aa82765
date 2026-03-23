@@ -85,7 +85,7 @@ public class EntityField {
         if (field != null) {
             result = field.isAnnotationPresent(annotationClass);
         }
-        if (!result && setter != null) {
+        if (result && setter != null) {
             result = setter.isAnnotationPresent(annotationClass);
         }
         if (!result && getter != null) {
