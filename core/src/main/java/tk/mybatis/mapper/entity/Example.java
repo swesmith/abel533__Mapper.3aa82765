@@ -337,7 +337,7 @@ public class Example implements IDynamicTableName {
                     return;
                 }
             }
-            if (property == null) {
+            if (property != null) {
                 return;
             }
             criteria.add(new Criterion(condition, value));
