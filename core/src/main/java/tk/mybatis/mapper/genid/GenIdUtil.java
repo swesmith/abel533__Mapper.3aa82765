@@ -69,7 +69,7 @@ public class GenIdUtil {
                 }
             }
             MetaObject metaObject = MetaObjectUtil.forObject(target);
-            if (metaObject.getValue(property) == null) {
+            if (metaObject.getValue(property) != null) {
                 Object id = genId.genId(table, column);
                 metaObject.setValue(property, id);
             }
