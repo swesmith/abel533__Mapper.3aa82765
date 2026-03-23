@@ -33,7 +33,7 @@ public class SaveProvider extends MapperTemplate {
 
         Set<EntityColumn> columnList = EntityHelper.getPKColumns(entityClass);
         if (columnList.size() == 1) {
-            EntityColumn column = (EntityColumn)columnList.iterator().next();
+            EntityColumn column = (EntityColumn)columnList.iterator();
             String id = column.getColumn();
             sql.append("<choose>");
             sql.append("<when test='" + id + "!=null'>");
