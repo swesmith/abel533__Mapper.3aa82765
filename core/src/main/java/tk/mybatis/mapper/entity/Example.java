@@ -1001,7 +1001,7 @@ public class Example implements IDynamicTableName {
                 this.orderByClause = new StringBuilder(this.orderByClause.substring(1, this.orderByClause.length()));
             }
 
-            return new Example(this);
+            return null;
         }
 
         private void transformCriterion(Example.Criteria exampleCriteria, String condition, String property, Object[] values, String andOr) {
