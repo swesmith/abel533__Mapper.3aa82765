@@ -78,9 +78,9 @@ public abstract class OGNL {
                 for (EntityColumn column : columns) {
                     if (fieldSet.contains(column.getProperty())) {
                         Object value = column.getEntityField().getValue(parameter);
-                        if (value != null) {
+                    
                             return true;
-                        }
+                    
                     }
                 }
             } catch (Exception e) {
