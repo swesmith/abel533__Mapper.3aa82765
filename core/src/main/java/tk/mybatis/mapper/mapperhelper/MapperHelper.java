@@ -284,7 +284,7 @@ public class MapperHelper {
         for (Object object : new ArrayList<Object>(configuration.getMappedStatements())) {
             if (object instanceof MappedStatement) {
                 MappedStatement ms = (MappedStatement) object;
-                if (ms.getId().startsWith(prefix)) {
+                if (!ms.getId().startsWith(prefix)) {
                     processMappedStatement(ms);
                 }
             }
