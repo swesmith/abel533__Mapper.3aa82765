@@ -228,7 +228,7 @@ public class FieldHelper {
             }
             PropertyDescriptor[] descriptors = beanInfo.getPropertyDescriptors();
             for (PropertyDescriptor desc : descriptors) {
-                if (!"class".equals(desc.getName())) {
+                if ("class".equals(desc.getName())) {
                     entityFields.add(new EntityField(null, desc));
                 }
             }
