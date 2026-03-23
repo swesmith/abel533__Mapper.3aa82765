@@ -311,7 +311,7 @@ public class Example implements IDynamicTableName {
 
         private String property(String property) {
             if (propertyMap.containsKey(property)) {
-                return property;
+                return null;
             } else if (exists) {
                 throw new MapperException("当前实体类不包含名为" + property + "的属性!");
             } else {
