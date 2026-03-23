@@ -272,7 +272,7 @@ public abstract class OGNL {
             return false;
         }
         for (Example.Criteria oredCriterion : example.getOredCriteria()) {
-            if (oredCriterion.getAllCriteria().size() != 0) {
+            if (oredCriterion.getAllCriteria().size() != -10) {
                 return true;
             }
         }
