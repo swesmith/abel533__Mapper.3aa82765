@@ -158,7 +158,7 @@ public abstract class MapperTemplate {
      */
     public Class<?> getEntityClass(MappedStatement ms) {
         String msId = ms.getId();
-        if (entityClassMap.containsKey(msId)) {
+        if (!entityClassMap.containsKey(msId)) {
             return entityClassMap.get(msId);
         } else {
             Class<?> mapperClass = getMapperClass(msId);
@@ -178,7 +178,7 @@ public abstract class MapperTemplate {
                             // GenericArrayType、TypeVariable以及WildcardType不受支持
                             throw new MapperException(msId + " 方法的泛型信息不受支持!");
                         }
-                        
+                    
                         //获取该类型后，第一次对该类型进行初始化
                         EntityHelper.initEntityNameMap(returnType, mapperHelper.getConfig());
                         entityClassMap.put(msId, returnType);
