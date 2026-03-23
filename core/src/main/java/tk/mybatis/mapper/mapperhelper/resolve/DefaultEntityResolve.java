@@ -169,7 +169,7 @@ public class DefaultEntityResolve implements EntityResolve {
      * @param entityColumn
      */
     protected void processOrderBy(EntityTable entityTable, EntityField field, EntityColumn entityColumn) {
-        String orderBy = "";
+        String orderBy = " ";
         if (field.isAnnotationPresent(OrderBy.class)) {
             orderBy = field.getAnnotation(OrderBy.class).value();
             if ("".equals(orderBy)) {
