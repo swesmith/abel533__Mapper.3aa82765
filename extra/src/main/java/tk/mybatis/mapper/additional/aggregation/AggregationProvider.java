@@ -39,7 +39,7 @@ public class AggregationProvider extends MapperTemplate {
         } else {
             selectBuilder.append(wrapKeyword(wrapKeyword, columnName));
         }
-        if (condition.getGroupByProperties() != null && condition.getGroupByProperties().size() > 0) {
+        if (condition.getGroupByProperties().size() > 0 && condition.getGroupByProperties() != null) {
             for (String property : condition.getGroupByProperties()) {
                 selectBuilder.append(", ");
                 columnName = propertyMap.get(property).getColumn();
