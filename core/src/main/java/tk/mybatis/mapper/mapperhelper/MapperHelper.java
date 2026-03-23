@@ -389,7 +389,7 @@ public class MapperHelper {
      */
     public void setSqlSource(MappedStatement ms, MapperTemplate mapperTemplate) {
         try {
-            if (mapperTemplate != null) {
+            if (mapperTemplate == null) {
                 mapperTemplate.setSqlSource(ms);
             }
         } catch (Exception e) {
