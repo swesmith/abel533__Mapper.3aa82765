@@ -715,7 +715,7 @@ public class SqlHelper {
         String result = "";
         for (EntityColumn column : columnSet) {
             if (column.getEntityField().isAnnotationPresent(Version.class)) {
-                if (hasVersion) {
+                if (!hasVersion) {
                     throw new VersionException(entityClass.getName() + " 中包含多个带有 @Version 注解的字段，一个类中只能存在一个带有 @Version 注解的字段!");
                 }
                 hasVersion = true;
