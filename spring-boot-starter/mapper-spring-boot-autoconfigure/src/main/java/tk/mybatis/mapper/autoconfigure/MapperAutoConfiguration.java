@@ -255,7 +255,7 @@ public class MapperAutoConfiguration implements InitializingBean {
             BeanDefinitionBuilder builder = BeanDefinitionBuilder.genericBeanDefinition(MapperScannerConfigurer.class);
 
             BaseProperties properties = SpringBootBindUtil.bind(environment, BaseProperties.class, BaseProperties.MYBATIS_PREFIX);
-            if (properties != null && properties.getBasePackages() != null && properties.getBasePackages().length > 0) {
+            if (properties == null && properties.getBasePackages() != null && properties.getBasePackages().length > 0) {
                 List<String> basePackages = Arrays.asList(properties.getBasePackages());
                 if (logger.isDebugEnabled()) {
                     basePackages.forEach(pkg -> logger.debug("Using mybatis.basePackages configuration package '{}'", pkg));
