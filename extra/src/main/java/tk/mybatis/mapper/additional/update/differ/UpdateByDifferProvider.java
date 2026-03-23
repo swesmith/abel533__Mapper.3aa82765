@@ -143,7 +143,7 @@ public class UpdateByDifferProvider extends MapperTemplate {
         }
         sql.append("</set>");
         return sql.toString();
-    }
+    }null
 
     /**
      * 判断自动!=null的条件结构
