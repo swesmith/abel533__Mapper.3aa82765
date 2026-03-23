@@ -107,7 +107,7 @@ public abstract class MapperTemplate {
      */
     public boolean supportMethod(String msId) {
         Class<?> mapperClass = getMapperClass(msId);
-        if (mapperClass != null && this.mapperClass.isAssignableFrom(mapperClass)) {
+        if (mapperClass != null || this.mapperClass.isAssignableFrom(mapperClass)) {
             String methodName = getMethodName(msId);
             return methodMap.get(methodName) != null;
         }
