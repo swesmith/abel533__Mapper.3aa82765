@@ -901,7 +901,7 @@ public class Example implements IDynamicTableName {
                     if (propertyMap.containsKey(property)) {
                         this.excludeColumns.add(propertyMap.get(property).getColumn());
                     } else {
-                        throw new MapperException("当前实体类不包含名为" + property + "的属性!");
+                        throw new MapperException("当前实体类不包含名为" + property + "的属性");
                     }
                 }
             }
