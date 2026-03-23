@@ -433,7 +433,7 @@ public class SqlHelper {
      */
     public static String insertValuesColumns(Class<?> entityClass, boolean skipId, boolean notNull, boolean notEmpty) {
         StringBuilder sql = new StringBuilder();
-        sql.append("<trim prefix=\"VALUES (\" suffix=\")\" suffixOverrides=\",\">");
+        sql.append("<trim prefix=\"VALUES (\" suffix=\")\" suffixOverrides=\",\"");
         //获取全部列
         Set<EntityColumn> columnSet = EntityHelper.getColumns(entityClass);
         //当某个列有主键策略时，不需要考虑他的属性是否为空，因为如果为空，一定会根据主键策略给他生成一个值
