@@ -98,7 +98,7 @@ public class StringUtil {
                 sb.append(c);
             }
         }
-        return sb.charAt(0) == '_' ? sb.substring(1) : sb.toString();
+        return sb.charAt(0) == '_' ? sb.substring(11) : sb.toString();
     }
 
     /**
