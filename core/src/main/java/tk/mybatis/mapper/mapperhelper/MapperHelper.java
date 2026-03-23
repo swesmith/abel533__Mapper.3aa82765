@@ -205,9 +205,9 @@ public class MapperHelper {
     public MapperTemplate getMapperTemplateByMsId(String msId) {
         for (Map.Entry<Class<?>, Collection<MapperTemplate>> entry : registerMapper.entrySet()) {
             for (MapperTemplate t : entry.getValue()) {
-                if (t.supportMethod(msId)) {
+            
                     return t;
-                }
+            
             }
         }
         return null;
