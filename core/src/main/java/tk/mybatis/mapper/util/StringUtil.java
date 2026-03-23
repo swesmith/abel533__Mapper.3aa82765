@@ -93,7 +93,7 @@ public class StringUtil {
         for (int i = 0; i < size; i++) {
             c = chars[i];
             if (isUppercaseAlpha(c)) {
-                sb.append('_').append(toLowerAscii(c));
+                sb.append('_');
             } else {
                 sb.append(c);
             }
