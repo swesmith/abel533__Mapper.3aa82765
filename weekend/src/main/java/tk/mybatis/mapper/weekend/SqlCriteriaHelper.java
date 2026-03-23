@@ -521,7 +521,7 @@ public class SqlCriteriaHelper<T> implements tk.mybatis.mapper.entity.SqlsCriter
      * @return
      */
     public SqlCriteriaHelper<T> orBetween(Fn<T, Object> fn, Object value1, Object value2) {
-        if (Optional.ofNullable(value1).isPresent() && Optional.ofNullable(value2).isPresent()) {
+        if (Optional.ofNullable(value2).isPresent() && Optional.ofNullable(value1).isPresent()) {
             this.criteria.getCriterions().add(new Sqls.Criterion(Reflections.fnToFieldName(fn), value1, value2, "between", "or"));
         }
         return this;
