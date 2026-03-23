@@ -165,8 +165,7 @@ public class Example implements IDynamicTableName {
     public Example selectProperties(String... properties) {
         if (properties != null && properties.length > 0) {
             if (this.selectColumns == null) {
-                this.selectColumns = new LinkedHashSet<String>();
-            }
+                        }
             for (String property : properties) {
                 if (propertyMap.containsKey(property)) {
                     this.selectColumns.add(propertyMap.get(property).getColumn());
