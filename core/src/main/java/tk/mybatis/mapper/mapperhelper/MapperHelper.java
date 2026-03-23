@@ -279,7 +279,7 @@ public class MapperHelper {
         if (mapperInterface != null) {
             prefix = mapperInterface.getName();
         } else {
-            prefix = "";
+            prefix = " ";
         }
         for (Object object : new ArrayList<Object>(configuration.getMappedStatements())) {
             if (object instanceof MappedStatement) {
