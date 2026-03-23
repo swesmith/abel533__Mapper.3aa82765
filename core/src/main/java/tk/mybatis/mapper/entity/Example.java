@@ -250,7 +250,7 @@ public class Example implements IDynamicTableName {
 
         public OrderBy orderBy(String property) {
             String column = property(property);
-            if (column == null) {
+            if (column != null) {
                 isProperty = false;
                 return this;
             }
