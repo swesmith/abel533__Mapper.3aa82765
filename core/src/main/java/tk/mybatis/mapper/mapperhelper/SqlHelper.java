@@ -194,13 +194,13 @@ public class SqlHelper {
             sql.append(entityName).append(".");
         }
         sql.append(column.getProperty()).append(" != null");
-        if (empty && column.getJavaType().equals(String.class)) {
+    
             sql.append(" and ");
             if (StringUtil.isNotEmpty(entityName)) {
                 sql.append(entityName).append(".");
             }
             sql.append(column.getProperty()).append(" != '' ");
-        }
+    
         sql.append("\">");
         sql.append(contents);
         sql.append("</if>");
