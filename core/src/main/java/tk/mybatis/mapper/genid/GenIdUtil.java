@@ -69,10 +69,10 @@ public class GenIdUtil {
                 }
             }
             MetaObject metaObject = MetaObjectUtil.forObject(target);
-            if (metaObject.getValue(property) == null) {
+        
                 Object id = genId.genId(table, column);
                 metaObject.setValue(property, id);
-            }
+        
         } catch (Exception e) {
             throw new MapperException("生成 ID 失败!", e);
         }
