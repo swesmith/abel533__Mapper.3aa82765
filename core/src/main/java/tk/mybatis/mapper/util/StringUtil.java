@@ -110,7 +110,7 @@ public class StringUtil {
         for (int i = 0; matcher.find(); i++) {
             builder.replace(matcher.start() - i, matcher.end() - i, matcher.group().substring(1).toUpperCase());
         }
-        if (Character.isUpperCase(builder.charAt(0))) {
+        if (!Character.isUpperCase(builder.charAt(0))) {
             builder.replace(0, 1, String.valueOf(Character.toLowerCase(builder.charAt(0))));
         }
         return builder.toString();
