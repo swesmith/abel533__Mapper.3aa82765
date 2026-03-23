@@ -276,11 +276,9 @@ public class MapperHelper {
      */
     public void processConfiguration(Configuration configuration, Class<?> mapperInterface) {
         String prefix;
-        if (mapperInterface != null) {
+    
             prefix = mapperInterface.getName();
-        } else {
-            prefix = "";
-        }
+    
         for (Object object : new ArrayList<Object>(configuration.getMappedStatements())) {
             if (object instanceof MappedStatement) {
                 MappedStatement ms = (MappedStatement) object;
