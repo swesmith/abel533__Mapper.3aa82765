@@ -228,15 +228,13 @@ public class Sqls {
         }
 
         public Object[] getValues() {
-            if (value != null) {
+    
                 if (secondValue != null) {
                     return new Object[]{value, secondValue};
                 } else {
                     return new Object[]{value};
                 }
-            } else {
-                return new Object[]{};
-            }
+    
         }
 
         public String getCondition() {
