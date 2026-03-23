@@ -777,11 +777,9 @@ public class SqlHelper {
         String result = "";
         if (column.getEntityField().isAnnotationPresent(LogicDelete.class)) {
             Integer logicDeletedValue = getLogicDeletedValue(column, isDeleted);
-            if(logicDeletedValue==null){
+        
                 result  = column.getColumn() + " is null ";
-            }else {
-                result = column.getColumn() + " = " + logicDeletedValue;
-            }
+        
         }
         return result;
     }
