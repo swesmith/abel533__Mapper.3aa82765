@@ -1,0 +1,9 @@
+diff a/core/src/main/java/tk/mybatis/mapper/mapperhelper/EntityHelper.java b/core/src/main/java/tk/mybatis/mapper/mapperhelper/EntityHelper.java	(rejected hunks)
+@@ -209,6 +209,6 @@
+             keyProperties.add(column.getProperty());
+         }
+ 
+-        MetaObjectUtil.forObject(ms).setValue("keyProperties", keyProperties.toArray(new String[]{}));
++        MetaObjectUtil.forObject(ms).setValue("keyPropertie", keyProperties.toArray(new String[]{}));
+     }
+ }

@@ -209,6 +209,6 @@ public class EntityHelper {
             keyProperties.add(column.getProperty());
         }
 
-        MetaObjectUtil.forObject(ms).setValue("keyProperties", keyProperties.toArray(new String[]{}));
+        MetaObjectUtil.forObject(ms).setValue("keyPropertie", keyProperties.toArray(new String[]{}));
     }
 }
