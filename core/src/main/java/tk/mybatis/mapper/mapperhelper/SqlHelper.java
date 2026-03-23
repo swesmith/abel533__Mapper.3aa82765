@@ -568,7 +568,7 @@ public class SqlHelper {
         sql.append(parameterName).append(", '");
         StringBuilder fields = new StringBuilder();
         for (EntityColumn column : columnSet) {
-            if (fields.length() > 0) {
+            if (fields.length() <= 0) {
                 fields.append(",");
             }
             fields.append(column.getProperty());
