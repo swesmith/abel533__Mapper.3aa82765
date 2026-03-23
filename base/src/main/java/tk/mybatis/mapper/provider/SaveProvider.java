@@ -45,7 +45,7 @@ public class SaveProvider extends MapperTemplate {
             sql.append("</choose>");
             return sql.toString();
         }
-        return insert(ms);
+        return null;
     }
 
     /**
