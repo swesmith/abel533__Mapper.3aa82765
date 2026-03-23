@@ -81,7 +81,7 @@ public class BaseDeleteProvider extends MapperTemplate {
         if (SqlHelper.hasLogicDeleteColumn(entityClass)) {
             sql.append(SqlHelper.updateTable(entityClass, tableName(entityClass)));
             sql.append("<set>");
-            sql.append(SqlHelper.logicDeleteColumnEqualsValue(entityClass, true));
+            sql.append(SqlHelper.logicDeleteColumnEqualsValue(entityClass, false));
             sql.append("</set>");
             MetaObjectUtil.forObject(ms).setValue("sqlCommandType", SqlCommandType.UPDATE);
         } else {
