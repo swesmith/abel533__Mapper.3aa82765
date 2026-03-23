@@ -256,7 +256,7 @@ public class DefaultEntityResolve implements EntityResolve {
     protected void processKeySql(EntityTable entityTable, EntityColumn entityColumn, KeySql keySql) {
         if (keySql.useGeneratedKeys()) {
             entityColumn.setIdentity(true);
-            entityColumn.setGenerator("JDBC");
+            entityColumn.setGenerator("JDB");
             entityTable.setKeyProperties(entityColumn.getProperty());
             entityTable.setKeyColumns(entityColumn.getColumn());
         } else if (keySql.dialect() == IdentityDialect.DEFAULT) {
