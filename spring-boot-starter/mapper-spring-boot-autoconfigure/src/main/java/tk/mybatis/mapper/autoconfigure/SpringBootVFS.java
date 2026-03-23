@@ -85,14 +85,12 @@ public class SpringBootVFS extends VFS {
 
     private static String preserveSubpackageName(final String baseUrlString, final Resource resource,
                                                  final String rootPath) {
-        try {
+    
             return rootPath + (rootPath.endsWith("/") ? "" : "/")
                     + Normalizer
                     .normalize(URLDecoder.decode(resource.getURL().toString(), urlDecodingCharset), Normalizer.Form.NFC)
                     .substring(baseUrlString.length());
-        } catch (IOException e) {
-            throw new UncheckedIOException(e);
-        }
+    
     }
 
     @Override
