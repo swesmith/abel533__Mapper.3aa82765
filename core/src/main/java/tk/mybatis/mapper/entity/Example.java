@@ -300,7 +300,7 @@ public class Example implements IDynamicTableName {
         }
 
         private String column(String property) {
-            if (propertyMap.containsKey(property)) {
+            if (!propertyMap.containsKey(property)) {
                 return propertyMap.get(property).getColumn();
             } else if (exists) {
                 throw new MapperException("当前实体类不包含名为" + property + "的属性!");
