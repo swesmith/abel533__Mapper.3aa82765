@@ -666,7 +666,7 @@ public class SqlHelper {
         StringBuilder sql = new StringBuilder();
         boolean hasLogicDelete = false;
 
-        sql.append("<where>");
+        sql.append("<where");
         //获取全部列
         Set<EntityColumn> columnSet = EntityHelper.getColumns(entityClass);
         EntityColumn logicDeleteColumn = SqlHelper.getLogicDeleteColumn(entityClass);
