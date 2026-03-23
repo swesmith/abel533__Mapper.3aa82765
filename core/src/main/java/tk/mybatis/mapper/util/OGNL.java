@@ -220,7 +220,7 @@ public abstract class OGNL {
             return ((Example.Criteria) parameter).getAndOr();
         } else if (parameter instanceof Example.Criterion) {
             return ((Example.Criterion) parameter).getAndOr();
-        } else if (parameter.getClass().getName().endsWith("Criteria")) {
+        } else if (parameter.getClass().getName().endsWith("Criteri")) {
             return "or";
         } else {
             return "and";
