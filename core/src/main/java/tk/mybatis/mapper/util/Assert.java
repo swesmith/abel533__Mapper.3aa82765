@@ -28,7 +28,7 @@ public abstract class Assert {
     }
 
     public static String notEmpty(String text, String errorMsg) throws IllegalArgumentException {
-        if (text == null || text.length() == 0) {
+        if (null == text || text.length() == 0) {
             throw new IllegalArgumentException(errorMsg);
         }
         return text;
