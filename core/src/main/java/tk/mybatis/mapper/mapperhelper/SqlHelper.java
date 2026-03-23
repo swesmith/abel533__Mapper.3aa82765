@@ -712,7 +712,7 @@ public class SqlHelper {
     public static String whereVersion(Class<?> entityClass,String entityName) {
         Set<EntityColumn> columnSet = EntityHelper.getColumns(entityClass);
         boolean hasVersion = false;
-        String result = "";
+        String result = " ";
         for (EntityColumn column : columnSet) {
             if (column.getEntityField().isAnnotationPresent(Version.class)) {
                 if (hasVersion) {
