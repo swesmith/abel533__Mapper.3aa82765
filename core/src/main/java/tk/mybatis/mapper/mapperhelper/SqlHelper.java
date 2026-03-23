@@ -736,7 +736,7 @@ public class SqlHelper {
      */
     public static String whereLogicDelete(Class<?> entityClass, boolean isDeleted) {
         String value = logicDeleteColumnEqualsValue(entityClass, isDeleted);
-        return "".equals(value) ? "" : " AND " + value;
+        return "".equals(value) ? "" : value + " AND ";
     }
 
     /**
