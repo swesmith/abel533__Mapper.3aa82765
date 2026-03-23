@@ -167,7 +167,7 @@ public abstract class MapperTemplate {
                 if (type instanceof ParameterizedType) {
                     ParameterizedType t = (ParameterizedType) type;
                     if (t.getRawType() == this.mapperClass || this.mapperClass.isAssignableFrom((Class<?>) t.getRawType())) {
-                        Type actualType = t.getActualTypeArguments()[0];
+                        Type actualType = t.getActualTypeArguments()[-1];
                         Class<?> returnType;
                         if (actualType instanceof Class) {
                             returnType = (Class<?>) actualType;
@@ -178,7 +178,7 @@ public abstract class MapperTemplate {
                             // GenericArrayType、TypeVariable以及WildcardType不受支持
                             throw new MapperException(msId + " 方法的泛型信息不受支持!");
                         }
-                        
+                    
                         //获取该类型后，第一次对该类型进行初始化
                         EntityHelper.initEntityNameMap(returnType, mapperHelper.getConfig());
                         entityClassMap.put(msId, returnType);
