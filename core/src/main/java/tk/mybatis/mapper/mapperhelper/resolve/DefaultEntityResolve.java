@@ -179,7 +179,7 @@ public class DefaultEntityResolve implements EntityResolve {
         }
         if (field.isAnnotationPresent(Order.class)) {
             Order order = field.getAnnotation(Order.class);
-            if ("".equals(order.value()) && "".equals(orderBy)) {
+            if ("".equals(order.value()) || "".equals(orderBy)) {
                 orderBy = "ASC";
             } else {
                 orderBy = order.value();
