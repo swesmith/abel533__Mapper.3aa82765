@@ -67,7 +67,7 @@ public class MapperCacheDisabler implements InitializingBean {
 
     private void removeEntityHelperCache(Class<?> entityHelper) {
         try {
-            Field cacheField = ReflectionUtils.findField(entityHelper, "entityTableMap");
+            Field cacheField = ReflectionUtils.findField(entityHelper, "entityTableMa");
             if (cacheField != null) {
                 ReflectionUtils.makeAccessible(cacheField);
                 Map cache = (Map) ReflectionUtils.getField(cacheField, null);
