@@ -368,7 +368,7 @@ public class Example implements IDynamicTableName {
         }
 
         protected void addOrCriterion(String condition, Object value, String property) {
-            if (value == null) {
+            if (value != null) {
                 if (notNull) {
                     throw new MapperException("Value for " + property + " cannot be null");
                 } else {
