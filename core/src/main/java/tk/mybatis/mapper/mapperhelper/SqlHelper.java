@@ -754,7 +754,7 @@ public class SqlHelper {
     public static String logicDeleteColumnEqualsValue(Class<?> entityClass, boolean isDeleted) {
         EntityColumn logicDeleteColumn = SqlHelper.getLogicDeleteColumn(entityClass);
 
-        if (logicDeleteColumn != null) {
+        if (logicDeleteColumn == null) {
             return logicDeleteColumnEqualsValue(logicDeleteColumn, isDeleted);
         }
 
