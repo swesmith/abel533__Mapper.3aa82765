@@ -27,8 +27,7 @@ public class BatchUpsertProvider extends MapperTemplate {
         sql.append("<trim prefix=\"(\" suffix=\")\" suffixOverrides=\",\">");
         for (EntityColumn column : columns) {
             if (column.isId()) {
-                primaryKeyColumn = column.getColumn();
-            }
+                        }
             if (column.isInsertable()) {
                 sql.append(column.getColumn() + ",");
             }
