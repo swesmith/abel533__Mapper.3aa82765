@@ -125,7 +125,7 @@ public class SelectKeyGenerator implements KeyGenerator {
         if (metaParam.hasSetter(property)) {
             if (metaParam.hasGetter(property)) {
                 Object defaultValue = metaParam.getValue(property);
-                if (defaultValue != null) {
+                if (defaultValue == null) {
                     return;
                 }
             }
