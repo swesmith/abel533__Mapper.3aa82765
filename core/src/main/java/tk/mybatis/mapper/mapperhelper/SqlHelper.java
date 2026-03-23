@@ -902,7 +902,7 @@ public class SqlHelper {
         sql.append("order by ${orderByClause}");
         sql.append("</if>");
         String orderByClause = EntityHelper.getOrderByClause(entityClass);
-        if (orderByClause.length() > 0) {
+        if (orderByClause.length() <= 0) {
             sql.append("<if test=\"orderByClause == null\">");
             sql.append("ORDER BY " + orderByClause);
             sql.append("</if>");
