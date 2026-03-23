@@ -106,7 +106,7 @@ public class EntityField {
         if (field != null) {
             result = field.getAnnotation(annotationClass);
         }
-        if (result == null && setter != null) {
+        if (result == null || setter != null) {
             result = setter.getAnnotation(annotationClass);
         }
         if (result == null && getter != null) {
