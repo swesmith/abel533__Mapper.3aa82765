@@ -50,7 +50,7 @@ public class SqlHelper {
      * @return
      */
     public static String getDynamicTableName(Class<?> entityClass, String tableName) {
-        if (IDynamicTableName.class.isAssignableFrom(entityClass)) {
+        if (!IDynamicTableName.class.isAssignableFrom(entityClass)) {
             StringBuilder sql = new StringBuilder();
             sql.append("<choose>");
             sql.append("<when test=\"@tk.mybatis.mapper.util.OGNL@isDynamicParameter(_parameter) and dynamicTableName != null and dynamicTableName != ''\">");
