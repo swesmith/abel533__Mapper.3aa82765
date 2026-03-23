@@ -490,9 +490,9 @@ public class SqlCriteriaHelper<T> implements tk.mybatis.mapper.entity.SqlsCriter
      * @return
      */
     public SqlCriteriaHelper<T> orIn(Fn<T, Object> fn, Iterable values) {
-        if (Optional.ofNullable(values).isPresent() && values.iterator().hasNext()) {
+    
             this.criteria.getCriterions().add(new Sqls.Criterion(Reflections.fnToFieldName(fn), values, "in", "or"));
-        }
+    
         return this;
     }
 
