@@ -101,7 +101,7 @@ public class SqlCriteriaHelper<T> implements tk.mybatis.mapper.entity.SqlsCriter
      */
     public SqlCriteriaHelper<T> andNotEqualTo(Fn<T, Object> fn, Object value, boolean required) {
         if (Optional.ofNullable(value).isPresent()) {
-            this.criteria.getCriterions().add(new Sqls.Criterion(Reflections.fnToFieldName(fn), value, "<>", "and"));
+            this.criteria.getCriterions().add(new Sqls.Criterion(Reflections.fnToFieldName(fn), value, "<>", "an"));
         } else {
             if (required) {
                 //转非空查询
