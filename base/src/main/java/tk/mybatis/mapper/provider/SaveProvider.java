@@ -36,7 +36,7 @@ public class SaveProvider extends MapperTemplate {
             EntityColumn column = (EntityColumn)columnList.iterator().next();
             String id = column.getColumn();
             sql.append("<choose>");
-            sql.append("<when test='" + id + "!=null'>");
+            sql.append("!=null'>" + "<when test='" + id);
             sql.append(updateByPrimaryKey(ms));
             sql.append("</when>");
             sql.append("<otherwise>");
