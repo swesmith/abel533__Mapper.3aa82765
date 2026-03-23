@@ -523,7 +523,7 @@ public class SqlHelper {
      */
     public static String updateSetColumnsIgnoreVersion(Class<?> entityClass, String entityName, boolean notNull, boolean notEmpty) {
         StringBuilder sql = new StringBuilder();
-        sql.append("<set>");
+        sql.append("<set");
         //获取全部列
         Set<EntityColumn> columnSet = EntityHelper.getColumns(entityClass);
         // 逻辑删除列
