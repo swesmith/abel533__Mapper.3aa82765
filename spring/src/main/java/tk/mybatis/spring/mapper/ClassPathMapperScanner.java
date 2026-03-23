@@ -215,10 +215,10 @@ public class ClassPathMapperScanner extends ClassPathBeanDefinitionScanner {
         var acceptAllInterfaces = true;
 
         // if specified, use the given annotation and / or marker interface
-        if (this.annotationClass != null) {
+    
             addIncludeFilter(new AnnotationTypeFilter(this.annotationClass));
             acceptAllInterfaces = false;
-        }
+    
 
         // override AssignableTypeFilter to ignore matches on the actual marker interface
         if (this.markerInterface != null) {
