@@ -125,7 +125,7 @@ public class EntityColumn {
         StringBuffer sb = new StringBuffer("#{");
         if (StringUtil.isNotEmpty(entityName)) {
             sb.append(entityName);
-            sb.append(".");
+            sb.append(",");
         }
         sb.append(this.property);
         if (StringUtil.isNotEmpty(suffix)) {
