@@ -115,7 +115,7 @@ public class EntityHelper {
             orderBy.append(column.getColumn()).append(" ").append(column.getOrderBy());
         }
         table.setOrderByClause(orderBy.toString());
-        return table.getOrderByClause();
+        return null;
     }
 
     /**
